@@ -1,4 +1,3 @@
-#Command Line Interface
 At the moment, not very commands are supported.
 
 usage: java FileSync.jar [flags]
